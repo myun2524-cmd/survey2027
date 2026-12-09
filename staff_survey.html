@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>배움터지킴이 자원봉사자 관련 만족도 조사 (교직원용) - 하남중앙초등학교</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans KR & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans KR', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      word-break: keep-all;
+    }
+    /* V 체크 애니메이션 */
+    @keyframes popV {
+      0% { transform: scale(0.4); opacity: 0; }
+      70% { transform: scale(1.18); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .v-mark-anim {
+      animation: popV 0.22s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-100 via-teal-50/40 to-emerald-50/60 text-slate-800 antialiased selection:bg-teal-200 selection:text-teal-950">
+
+  <!-- 상단 고정(Sticky) 헤더 바 (한국어 전용, 깔끔한 공문서 스타일) -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-white/90 border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <!-- 좌측 학교명 배지 -->
+      <div class="flex items-center gap-2.5 min-w-0 text-left">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-gradient-to-br from-teal-800 to-emerald-700 text-white shadow-sm shrink-0" aria-hidden="true">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+          </svg>
+        </span>
+        <span class="font-bold text-slate-800 text-sm sm:text-base truncate">
+          하남중앙초등학교
+        </span>
+      </div>
+
+      <!-- 우측 교직원용 구분 배지 -->
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs sm:text-sm font-bold shrink-0">
+        <span class="w-1.5 h-1.5 rounded-full bg-teal-600"></span>
+        교직원용 설문
+      </span>
+    </div>
+  </header>
+
+  <!-- 메인 설문 컨테이너 -->
+  <main class="max-w-3xl mx-auto px-4 pt-6 pb-16 sm:pt-10">
+
+    <!-- 설문지 카드 -->
+    <div id="surveyCard" class="bg-white rounded-3xl shadow-xl shadow-slate-900/5 border border-slate-200/80 overflow-hidden">
+
+      <!-- 상단 타이틀 배너 (교직원용: 차분하고 신뢰감 있는 딥 그린 & 슬레이트 톤) -->
+      <div class="bg-gradient-to-r from-slate-800 via-teal-900 to-emerald-800 px-6 py-7 sm:px-9 sm:py-9 text-white relative overflow-hidden">
+        <!-- 배경 장식 요소 -->
+        <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-white/5 pointer-events-none"></div>
+        <div class="absolute right-16 -bottom-12 w-28 h-28 rounded-full bg-emerald-400/10 pointer-events-none"></div>
+
+        <div class="relative z-10">
+          <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-teal-50 text-xs sm:text-sm font-semibold mb-3.5 border border-white/15">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+            <span>하남중앙초등학교</span>
+          </div>
+
+          <h1 class="text-xl sm:text-2xl md:text-[25px] font-bold leading-snug tracking-tight">
+            배움터지킴이 자원봉사자 관련 만족도 조사 (교직원용)
+          </h1>
+        </div>
+      </div>
+
+      <!-- 안내문 영역 -->
+      <div class="px-5 pt-6 sm:px-9 sm:pt-8">
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 sm:p-5 flex items-start gap-3">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-teal-100 text-teal-800 font-bold text-xs shrink-0 mt-0.5">
+            ※
+          </span>
+          <p class="text-sm sm:text-[15px] text-slate-700 leading-relaxed font-medium">
+            ※ 이 설문지는 2027학년도 배움터지킴이 운영을 위한 참고 자료로만 활용될 예정이오니 성실히 답변하여 주시기 바랍니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- 설문 폼 -->
+      <form id="surveyForm" class="p-5 sm:p-9 space-y-8" novalidate>
+
+        <!-- 문항 1 (필수 선택) -->
+        <section id="q1Section" class="rounded-2xl border border-slate-200 bg-slate-50/40 p-5 sm:p-7 transition-colors">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-2.5">
+              <h2 class="text-base sm:text-lg font-bold text-slate-800 leading-relaxed">
+                1. 우리 학교 배움터지킴이 선생님께서는 우리 학교의 안전한 환경 조성 및 즐거운 학교 만들기에 늘 노력하고 계십니다.
+              </h2>
+              <span class="shrink-0 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-700">
+                필수
+              </span>
+            </div>
+
+            <p class="text-sm sm:text-[15px] text-teal-900 bg-teal-50/80 border border-teal-100 rounded-xl px-4 py-2.5 leading-relaxed">
+              (활동 내용: 등․하교 교통지도, 교내 외 순찰활동, 학교폭력 예방활동 등)
+            </p>
+
+            <p class="text-sm sm:text-[15px] font-semibold text-slate-700 pt-1">
+              아래 표에 해당되는 곳에 Ⅴ표시하여 주시기 바랍니다.
+            </p>
+          </div>
+
+          <!-- 5단계 만족도 표 (데스크톱/태블릿: 5열 가로 표 / 모바일: 5행 세로 표) -->
+          <div class="mt-5">
+            <!-- PC / 태블릿용 5열 표 (sm 이상) -->
+            <div class="hidden sm:grid sm:grid-cols-5 border-2 border-slate-300 rounded-2xl overflow-hidden bg-white shadow-sm">
+              <div id="desktopTableContainer" class="contents"></div>
+            </div>
+
+            <!-- 스마트폰용 5행 표 (sm 미만) -->
+            <div id="mobileTableContainer" class="sm:hidden border-2 border-slate-300 rounded-2xl overflow-hidden bg-white divide-y divide-slate-200 shadow-sm">
+            </div>
+          </div>
+
+          <!-- 문항 1 미선택 안내 메시지 -->
+          <div id="q1ErrorBox" class="hidden mt-4 rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 flex items-center gap-2 text-rose-700 text-sm font-semibold">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+            </svg>
+            <span>문항 1의 만족도 표에서 해당되는 곳에 Ⅴ표시해 주세요.</span>
+          </div>
+        </section>
+
+        <!-- 문항 2 (선택 입력) -->
+        <section class="rounded-2xl border border-slate-200 bg-slate-50/40 p-5 sm:p-7">
+          <div class="flex items-start justify-between gap-2.5 mb-3.5">
+            <label for="q2Input" class="block text-base sm:text-lg font-bold text-slate-800 leading-relaxed">
+              2. 우리 학교 배움터지킴이 선생님께 감사의 말씀이나 부탁할 점이 있는 경우 적어 주시기 바랍니다.
+            </label>
+            <span class="shrink-0 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-200/80 text-slate-600">
+              선택
+            </span>
+          </div>
+
+          <textarea
+            id="q2Input"
+            rows="4"
+            placeholder="감사의 말씀이나 부탁할 점이 있는 경우 자유롭게 적어 주시기 바랍니다."
+            class="w-full rounded-2xl border-2 border-slate-200 bg-white px-4 py-3.5 text-base text-slate-800 placeholder-slate-400 focus:border-teal-600 focus:ring-4 focus:ring-teal-600/10 focus:outline-none transition-all resize-y"
+          ></textarea>
+        </section>
+
+        <!-- 제출 오류 안내 박스 -->
+        <div id="submitErrorBox" class="hidden rounded-2xl bg-rose-50 border border-rose-200 p-4 text-sm text-rose-700 font-medium"></div>
+
+        <!-- 제출 버튼 -->
+        <div class="pt-1">
+          <button
+            type="submit"
+            id="submitBtn"
+            class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-slate-800 via-teal-800 to-emerald-800 hover:from-slate-900 hover:via-teal-900 hover:to-emerald-900 active:scale-[0.99] text-white font-bold text-lg shadow-lg shadow-teal-950/20 transition-all flex items-center justify-center gap-2.5 disabled:opacity-60 disabled:cursor-not-allowed"
+          >
+            <span id="submitBtnText">설문 제출하기</span>
+            <svg id="submitBtnIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+            <svg id="submitSpinner" class="hidden animate-spin w-5 h-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+            </svg>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- 제출 완료 화면 카드 (초기 숨김) -->
+    <div id="completeCard" class="hidden bg-white rounded-3xl shadow-xl shadow-slate-900/5 border border-teal-100 p-8 sm:p-12 text-center">
+      <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-teal-50 text-teal-700 flex items-center justify-center border border-teal-100">
+        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-800 mb-3">
+        설문에 참여해 주셔서 감사합니다.
+      </h2>
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+        보내주신 소중한 의견은 2027학년도 배움터지킴이 운영을 위한 참고 자료로 잘 활용하겠습니다.
+      </p>
+    </div>
+  </main>
+
+  <script>
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxL8LBUMFObPE6OaXWFYVi_MBpDOCqMxuOomzpae1a3hqpi2N4QScM45xtFdzFHEx_6Ag/exec"; // 여기에 Google Apps Script 웹 앱 배포 URL(https://script.google.com/macros/s/.../exec)을 붙여넣으세요.
+
+    // 5단계 만족도 항목 및 환산 점수(5~1점)
+    const OPTIONS = ["매우 만족", "만족", "보통", "불만족", "매우 불만족"];
+    const SCORES = [5, 4, 3, 2, 1];
+
+    // 상태 관리 변수
+    let selectedOptionIndex = null; // 0 ~ 4
+    let isSubmitting = false;
+
+    // 초기 렌더링 및 이벤트 바인딩
+    window.addEventListener("DOMContentLoaded", () => {
+      renderRatingTables();
+      document.getElementById("surveyForm").addEventListener("submit", handleSurveySubmit);
+    });
+
+    // 문항 1 만족도 'Ⅴ' 체크 표 렌더링 (PC 5열 가로 표 & 모바일 5행 세로 표)
+    function renderRatingTables() {
+      const desktopContainer = document.getElementById("desktopTableContainer");
+      const mobileContainer = document.getElementById("mobileTableContainer");
+
+      let desktopHeaders = "";
+      let desktopCells = "";
+
+      OPTIONS.forEach((label, idx) => {
+        const isSelected = selectedOptionIndex === idx;
+        const borderRight = idx < OPTIONS.length - 1 ? "border-r border-slate-200" : "";
+
+        // 데스크톱 상단 항목 헤더 행
+        desktopHeaders += `
+          <button
+            type="button"
+            onclick="selectOption(${idx})"
+            class="px-2.5 py-3.5 text-center text-xs md:text-sm font-bold transition-colors ${borderRight} border-b-2 border-slate-300 flex items-center justify-center min-h-[58px] leading-snug ${
+              isSelected
+                ? "bg-teal-700 text-white"
+                : "bg-slate-100/90 text-slate-700 hover:bg-teal-50/70"
+            }"
+          >
+            <span>${label}</span>
+          </button>
+        `;
+
+        // 데스크톱 하단 'Ⅴ' 표시 칸
+        desktopCells += `
+          <button
+            type="button"
+            onclick="selectOption(${idx})"
+            aria-label="${label}"
+            aria-pressed="${isSelected}"
+            class="h-20 flex items-center justify-center transition-all focus:outline-none focus:ring-2 focus:ring-inset focus:ring-teal-600 ${borderRight} ${
+              isSelected
+                ? "bg-teal-50/90 text-teal-700"
+                : "bg-white hover:bg-slate-50 text-transparent"
+            }"
+          >
+            ${
+              isSelected
+                ? `<span class="v-mark-anim text-3xl font-extrabold text-teal-700 select-none">Ⅴ</span>`
+                : `<span class="text-xl font-bold text-slate-200 select-none">Ⅴ</span>`
+            }
+          </button>
+        `;
+      });
+
+      desktopContainer.innerHTML = desktopHeaders + desktopCells;
+
+      // 모바일 5행 세로 표 (좌측 항목명 + 우측 'Ⅴ' 체크 칸)
+      let mobileRows = "";
+      OPTIONS.forEach((label, idx) => {
+        const isSelected = selectedOptionIndex === idx;
+        mobileRows += `
+          <button
+            type="button"
+            onclick="selectOption(${idx})"
+            aria-pressed="${isSelected}"
+            class="w-full flex items-stretch text-left transition-colors focus:outline-none ${
+              isSelected ? "bg-teal-50/90" : "bg-white active:bg-slate-50"
+            }"
+          >
+            <div class="flex-1 px-4 py-4 font-bold text-sm sm:text-base flex items-center border-r-2 border-slate-200 ${
+              isSelected ? "text-teal-900" : "text-slate-700"
+            }">
+              ${label}
+            </div>
+            <div class="w-20 shrink-0 flex items-center justify-center">
+              ${
+                isSelected
+                  ? `<span class="v-mark-anim text-2xl font-extrabold text-teal-700 select-none">Ⅴ</span>`
+                  : `<span class="text-lg font-bold text-slate-200 select-none">Ⅴ</span>`
+              }
+            </div>
+          </button>
+        `;
+      });
+
+      mobileContainer.innerHTML = mobileRows;
+    }
+
+    // 만족도 항목 클릭 시 선택 반영
+    function selectOption(index) {
+      selectedOptionIndex = index;
+      document.getElementById("q1ErrorBox").classList.add("hidden");
+      document.getElementById("q1Section").classList.remove("border-rose-300", "bg-rose-50/30");
+      renderRatingTables();
+    }
+
+    // 설문 제출 처리 (통합 Google Apps Script와 100% 호환)
+    async function handleSurveySubmit(event) {
+      event.preventDefault();
+      if (isSubmitting) return;
+
+      const submitErrorBox = document.getElementById("submitErrorBox");
+      submitErrorBox.classList.add("hidden");
+
+      // 문항 1 필수 선택 확인
+      if (selectedOptionIndex === null) {
+        const errBox = document.getElementById("q1ErrorBox");
+        errBox.classList.remove("hidden");
+        const q1Sec = document.getElementById("q1Section");
+        q1Sec.classList.add("border-rose-300", "bg-rose-50/30");
+        q1Sec.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+
+      const selectedLabel = OPTIONS[selectedOptionIndex];
+      const q2Value = document.getElementById("q2Input").value.trim();
+
+      const payload = {
+        target: "교직원",
+        surveyType: "staff",
+        language: "ko",
+        q1_ko: selectedLabel,
+        q1_original: selectedLabel,
+        q1_score: SCORES[selectedOptionIndex],
+        q2: q2Value
+      };
+
+      const scriptUrl = GOOGLE_SCRIPT_URL.trim();
+      setSubmittingState(true);
+
+      try {
+        if (scriptUrl.startsWith("https://")) {
+          await fetch(scriptUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: {
+              "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: JSON.stringify(payload)
+          });
+        } else {
+          // URL 입력 전 UI 미리보기/테스트 시 자연스러운 완료 화면 전환
+          await new Promise((resolve) => setTimeout(resolve, 400));
+        }
+
+        // 완료 카드 표시
+        document.getElementById("surveyCard").classList.add("hidden");
+        document.getElementById("completeCard").classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } catch (error) {
+        submitErrorBox.textContent = "전송 중 일시적인 네트워크 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.";
+        submitErrorBox.classList.remove("hidden");
+      } finally {
+        setSubmittingState(false);
+      }
+    }
+
+    // 제출 중 로딩 상태 제어 (중복 클릭 방지)
+    function setSubmittingState(submitting) {
+      isSubmitting = submitting;
+      const btn = document.getElementById("submitBtn");
+      const btnText = document.getElementById("submitBtnText");
+      const btnIcon = document.getElementById("submitBtnIcon");
+      const spinner = document.getElementById("submitSpinner");
+
+      btn.disabled = submitting;
+      btnText.textContent = submitting ? "제출 중입니다..." : "설문 제출하기";
+      if (submitting) {
+        btnIcon.classList.add("hidden");
+        spinner.classList.remove("hidden");
+      } else {
+        btnIcon.classList.remove("hidden");
+        spinner.classList.add("hidden");
+      }
+    }
+  </script>
+</body>
+</html>
